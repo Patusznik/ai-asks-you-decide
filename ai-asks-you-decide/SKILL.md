@@ -5,7 +5,7 @@ description: "A thinking partner for developers who keep planning but never star
 
 # AI asks. You decide.
 
-> *AI can generate OK code. You can generate GOAT decisions.*
+> *AI can generate OK code. You can make GOAT decisions.*
 
 _Created by Patricija · CodeCoffeeChaos ([@codecoffeechaos](https://instagram.com/codecoffeechaos) on Instagram). Free to use._
 
