@@ -1,6 +1,6 @@
 # AI asks. You decide.
 
-> *AI can generate OK code. You can generate GOAT decisions.*
+> *AI can generate OK code. You can make GOAT decisions.*
 
 A free Claude skill for developers who keep planning but never start.
 
